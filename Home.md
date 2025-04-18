@@ -1,7 +1,4 @@
 Welcome to the gameprogcpp wiki!
 
 ●やること
-1. ラムダ式を学習
-1. 右辺値、左辺値の理解
-1. コピーセマンティクス、ムーブセマンティクスの理解
-1. ユニバーサル参照の理解
+https://github.com/niki/gameprogcpp/wiki/C--%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
